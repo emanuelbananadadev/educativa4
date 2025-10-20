@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "325417670877",
+    "project_id": "react-native-password",
+    "storage_bucket": "react-native-password.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:325417670877:android:a7c95ce9d5092613b4a334",
+        "android_client_info": {
+          "package_name": "com.educativa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCY3wStPdgrvyUW4wgUVKmFaJayudBDC8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
